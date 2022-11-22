@@ -4,6 +4,8 @@ Before:
 - [ ] Update the tutorials
 - [ ] Ensure there exists documentation for the new features
 - [ ] Test to make sure SnarkyJS+zkapp-cli is compatible with whichever network we're targeting (mainnet, testnet, etc)
+- [ ] Update SnarkyJS API Reference on the docs website
+- [ ] Test to make sure SnarkyJS + Mina Signer generate compatible signatures for whichever network we're targeting (mainnet, testnet, etc)
 
 Execution:
 - [ ] Bump the version in snarkyjs
@@ -13,3 +15,4 @@ Execution:
 - [ ] Merge those PRs. Warning: Only merge the CLI PR once the snarkyjs one finished and auto-published the release!
 - [ ] PR for the automatic API documentation changes
 - [ ] PR for the hand-written documentation changes
+- [ ] PR for updating the SnarkyJS API Reference on the docs website
