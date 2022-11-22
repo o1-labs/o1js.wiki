@@ -1,0 +1,14 @@
+Before:
+- [ ] Update examples in zkapp-cli
+- [ ] Update examples in the documentation
+- [ ] Update the tutorials
+- [ ] Ensure there exists documentation for the new features
+
+Execution:
+- [ ] Bump the version in snarkyjs
+- [ ] Make the "unreleased changes" section in the CHANGELOG.md the section for the current release
+- [ ] Make a PR to main
+- [ ] Make a PR for the zkapp-CLI to bump both the snarkyjs and CLI versions
+- [ ] Merge those PRs. Warning: Only merge the CLI PR once the snarkyjs one finished and auto-published the release!
+- [ ] PR for the automatic API documentation changes
+- [ ] PR for the hand-written documentation changes
