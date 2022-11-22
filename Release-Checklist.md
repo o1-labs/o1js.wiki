@@ -3,6 +3,7 @@ Before:
 - [ ] Update examples in the documentation
 - [ ] Update the tutorials
 - [ ] Ensure there exists documentation for the new features
+- [ ] Test to make sure SnarkyJS+zkapp-cli is compatible with whichever network we're targeting (mainnet, testnet, etc)
 
 Execution:
 - [ ] Bump the version in snarkyjs
