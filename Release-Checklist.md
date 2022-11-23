@@ -1,6 +1,6 @@
 Before:
 - [ ] Update examples in zkapp-cli
-- [ ] Update the documentation (main docs, examples)
+- [ ] Update code examples and references to SnarkyJS API in the documentation
 - [ ] Update the tutorials
 - [ ] Ensure there exists documentation for the new features
 
