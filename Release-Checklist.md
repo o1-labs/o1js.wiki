@@ -7,7 +7,7 @@ Before:
 Execution:
 - [ ] Bump the version in SnarkyJS 
 - [ ] Make the "unreleased changes" section in the CHANGELOG.md the section for the current release
-- [ ] If this update corresponds to a network update: Rebuild SnarkyJS from the corresponding Mina source branch (currently `mina/release/2.0.0`), using `./scripts/update-snarkyjs-bindings.sh` in the Mina repo
+- [ ] If this update corresponds to a network update: Rebuild SnarkyJS from the corresponding Mina source branch (currently `mina/rampup`), using `./scripts/update-snarkyjs-bindings.sh` in the Mina repo
   - Check in the updated bindings
   - With the updated bindings, test to make sure SnarkyJS + Mina Signer generate compatible signatures for whichever network we're targeting (mainnet, testnet, etc)
 - [ ] Make a PR to main with the 3 changes above and merge it
